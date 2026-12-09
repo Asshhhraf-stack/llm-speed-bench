@@ -1,4 +1,4 @@
-# openai-compat-bench
+# llm-speed-bench
 
 A small Python script that benchmarks **any OpenAI-compatible chat completions endpoint**, including Ollama, vLLM, llama.cpp server, LM Studio, Cerebras, Groq, OpenRouter, Together and others. For each provider it streams the same prompt several times and reports:
 
